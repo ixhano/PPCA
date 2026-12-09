@@ -1,0 +1,12 @@
+# Berkas build lokal: skrip pembangun, render halaman/slide, dan berkas antara
+_build/
+
+# Sampah sistem dan editor
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+~$*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
